@@ -1,3 +1,3 @@
-Welcome to the datt1939-3 and datt1939-4 wiki!
+# Welcome to the datt1939 lab wiki
 
 [[2020f]]
